@@ -62,22 +62,3 @@
 
 ### **Authentication**
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON Web Tokens&logoColor=white">
-
-
-
-## 프로젝트 구조
-```sh
-live-chat/
-│
-├── client/               # 프론트엔드 코드
-│   ├── src/
-│   └── public/
-│
-├── server/               # 백엔드 코드
-│   ├── src/
-│   └── config/
-│
-├── .env                  # 환경 변수 파일
-├── package.json          # 패키지 설정 파일
-└── README.md             # 리드미 파일
-```
