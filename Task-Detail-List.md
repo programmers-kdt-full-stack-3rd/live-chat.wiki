@@ -23,8 +23,8 @@
    - JWT 토큰 생성 및 응답
 
 4. **인증 번호 확인 API 구현**
-   - `GET /api/user/email-auth?auth_num={authNum}` 엔드포인트 생성
-   - 요청 쿼리 유효성 검사
+   - `POST /api/user/email-auth-check` 엔드포인트 생성
+   - 요청 바디 유효성 검사
    - 이메일 인증(인증번호 검증)
    - 응답
 
