@@ -1,5 +1,3 @@
-# Home
-
 ## Projects
 - 📄 [프로젝트 개요](Project-Info)
 - 📂 [디렉토리 구조](Directory-Structure)
