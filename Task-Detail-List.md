@@ -20,7 +20,7 @@
 1. **인증 번호 생성, 수정, 삭제 API 구현**
    - `POST, PUT, DELETE /api/auth/email/verification` 엔드포인트 생성
    - 요청 바디의 이메일 유효성 검사
-   - 이메일 인증 토큰 검사
+   - `PUT, DELETE` 이메일 인증 토큰 검사
    - `POST, PUT` 랜덤 인증번호(4자리) 생성 및 해싱 처리
    - DB에서 리소스 생성, 수정, 삭제
    - JWT 토큰 발급 및 응답
